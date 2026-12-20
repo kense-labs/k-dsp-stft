@@ -1,6 +1,6 @@
 # k-dsp-stft
 
-K1562 · 短时频谱 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1562 · 短时频谱 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 短时傅里叶变换(STFT)分帧与频点规划器，校验 2 的幂窗口长与步移 hop<=fft_size，计算总帧数与单边频点数。
 
@@ -11,7 +11,7 @@ K1562 · 短时频谱 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import dsp_stft;`：
 
 ```sh
-k add kense-labs/k-dsp-stft --version "^0.1.0"
+k add kense-labs/k-dsp-stft --version "^0.1.1"
 k lock
 k audit
 ```
