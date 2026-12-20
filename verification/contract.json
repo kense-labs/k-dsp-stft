@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 短时傅里叶变换(STFT)分帧与频点规划器，校验 2 的幂窗口长与步移 hop<=fft_size，计算总帧数与单边频点数。",
+  "domain": "信号长度、FFT 窗长(256/300)与步移 hop(0..512)共 24 组 STFT 验证。",
+  "mutant": [
+    "    if req.hop_size <= 0 || req.hop_size > req.fft_size {",
+    "    if req.hop_size <= 0 || req.hop_size > req.fft_size * 2 {"
+  ]
+}
