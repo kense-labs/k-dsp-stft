@@ -1,6 +1,6 @@
 package {
     name = "dsp_stft"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1562 K 短时频谱 (图形与媒体 / 信号处理)"
