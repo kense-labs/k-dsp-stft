@@ -1,4 +1,4 @@
-namespace core;
+namespace dsp_stft_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace dsp_stft;
 
 import std;
-import .internal.core;
+import .internal.dsp_stft_core;
 
 struct StftSpec {
     signal_len: i64 = 1024,
@@ -25,7 +25,7 @@ fn stft_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn analyze_frames(req: StftSpec&) -> StftPlan {
-    if !core::is_pow2(req.fft_size) || req.fft_size < 4 || req.fft_size > 16384 {
+    if !dsp_stft_core::is_pow2(req.fft_size) || req.fft_size < 4 || req.fft_size > 16384 {
         return StftPlan { ok: false, rc: 1, .. };
     }
     if req.hop_size <= 0 || req.hop_size > req.fft_size {
