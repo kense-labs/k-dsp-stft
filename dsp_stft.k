@@ -16,7 +16,7 @@ struct StftPlan {
     freq_bins:   i64  = 0,
 }
 
-fn stft_diagnostic(rc: i64) -> const u8[:] {
+inline fn stft_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_fft_window_size"; }
     if rc == 2 { return "invalid_hop_size"; }
@@ -24,7 +24,7 @@ fn stft_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn analyze_frames(req: StftSpec&) -> StftPlan {
+inline fn analyze_frames(req: StftSpec&) -> StftPlan {
     if !dsp_stft_core::is_pow2(req.fft_size) || req.fft_size < 4 || req.fft_size > 16384 {
         return StftPlan { ok: false, rc: 1, .. };
     }
